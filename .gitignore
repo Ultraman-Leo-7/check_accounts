@@ -1,0 +1,7 @@
+# 实际使用的脚本（包含密钥等隐私信息）
+check.py
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
